@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0724-find-pivot-index) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0905-sort-array-by-parity](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0905-sort-array-by-parity) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1480-running-sum-of-1d-array](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/1480-running-sum-of-1d-array) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0219-contains-duplicate-ii) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0724-find-pivot-index) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1480-running-sum-of-1d-array](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
