@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0016-3sum-closest) |
+| [0053-maximum-subarray](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0053-maximum-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0219-contains-duplicate-ii) |
 | [0611-valid-triangle-number](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0611-valid-triangle-number) |
@@ -98,4 +99,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1480-running-sum-of-1d-array](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/1732-find-the-highest-altitude) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/KumarAditya63/https-github.com-KumarAditya63-Leetcode-que/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
